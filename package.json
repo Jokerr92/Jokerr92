@@ -1,0 +1,16 @@
+{
+  "name": "acc-metaverse",
+  "version": "0.1.0",
+  "description": "ACC Metaverse - 16 AI agents in a 3D isometric campus",
+  "private": true,
+  "scripts": {
+    "dev": "npx convex dev",
+    "deploy": "npx convex deploy"
+  },
+  "dependencies": {
+    "convex": "^1.17.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
